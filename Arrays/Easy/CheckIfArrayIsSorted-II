@@ -1,0 +1,13 @@
+class Solution {
+    public boolean isSorted(ArrayList<Integer> nums) {
+        //your code goes here
+        int n=nums.size()-1, cnt=0;
+        for(int i=0;i<n;i++){
+            if(nums.get(i) < nums.get(i+1)){
+                cnt++;
+            }
+        }
+        if(cnt !=n) return false;
+        return true;
+    }
+}

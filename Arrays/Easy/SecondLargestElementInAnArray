@@ -1,0 +1,15 @@
+class Solution {
+    public int secondLargestElement(int[] nums) {
+        int n=nums.length, max=Integer.MIN_VALUE, secmax=Integer.MIN_VALUE;
+        for(int i=0;i<n;i++){
+            if(nums[i]>max){
+                secmax=max;
+                max=nums[i];
+            } else if( nums[i] < max && nums[i]> secmax ){
+                secmax=nums[i];
+            }
+        }
+        if(secmax == Integer.MIN_VALUE) return -1;
+        return secmax;
+    }
+}

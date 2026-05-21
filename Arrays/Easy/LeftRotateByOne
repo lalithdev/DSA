@@ -1,0 +1,11 @@
+class Solution {
+    public void rotateArrayByOne(int[] nums) {
+        int n=nums.length, first=nums[0];
+        int k=0;
+        for(int i=1;i<n;i++){
+            nums[k]=nums[i];
+            k++;
+        }
+        nums[n-1]=first;
+    }
+}
